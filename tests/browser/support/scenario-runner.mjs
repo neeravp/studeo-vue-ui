@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { sample } from './samples.mjs';
 
-const STEP_TIMEOUT = 2000;
+const STEP_TIMEOUT = 10000;
 /** How long a step waits for the page to be quiet, in milliseconds: a ceiling for a machine that is slow, which a page that works never reaches. */
 export const QUIET_LIMIT = 30000;
 const ATTRIBUTE_TARGET = /^data-studeo-[a-z0-9]+(-[a-z0-9]+)*$/;

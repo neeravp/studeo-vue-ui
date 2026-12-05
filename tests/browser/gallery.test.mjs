@@ -16,10 +16,10 @@ test('a fixture that is not there shows an error instead of a component', async 
     assert.match(await alert.textContent(), /no fixture "nothing\.here"/);
 });
 
-test('every scenario of an implemented component passes in the gallery', async ({ page, galleryServer }) => {
-    const implemented = implementedComponents();
+const implemented = implementedComponents();
 
-    for (const scenario of scenarios.filter((candidate) => implemented.includes(candidate.component))) {
+for (const scenario of scenarios.filter((candidate) => implemented.includes(candidate.component))) {
+    test(`scenario ${scenario.id}`, async ({ page, galleryServer }) => {
         await runScenario(page, (fixture) => fixtureUrl(galleryServer.baseUrl, fixture), scenario);
-    }
-});
+    });
+}
