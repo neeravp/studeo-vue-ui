@@ -1,0 +1,67 @@
+/* The design tokens of the specification as CSS variables. Generated: do not edit. */
+@layer studeo {
+    :root {
+        --studeo-color-background: #fafafa;
+        --studeo-color-text: #18181b;
+        --studeo-color-accent: #7c3aed;
+        --studeo-color-danger: #dc2626;
+        --studeo-color-success: #15803d;
+        --studeo-color-warning: #b45309;
+        --studeo-color-info: #0369a1;
+        --studeo-color-overlay: #00000080;
+        --studeo-radius-control: 0.375rem;
+        --studeo-radius-container: 0.75rem;
+        --studeo-radius-pill: 9999px;
+        --studeo-font-family-sans: ui-sans-serif, system-ui, sans-serif;
+        --studeo-font-family-mono: ui-monospace, monospace;
+        --studeo-derive-surface-lift: 100%;
+        --studeo-derive-border-mix: 10%;
+        --studeo-derive-border-strong-mix: 56%;
+        --studeo-derive-text-muted-mix: 32%;
+        --studeo-derive-subtle-mix: 6%;
+        --studeo-derive-text-min: 0;
+        --studeo-derive-text-max: 0.44;
+    }
+
+    :root.dark {
+        --studeo-color-background: #09090b;
+        --studeo-color-text: #fafafa;
+        --studeo-color-accent: #a78bfa;
+        --studeo-color-danger: #f87171;
+        --studeo-color-success: #4ade80;
+        --studeo-color-warning: #fbbf24;
+        --studeo-color-info: #38bdf8;
+        --studeo-color-overlay: #000000b3;
+        --studeo-derive-surface-lift: 8%;
+        --studeo-derive-border-mix: 14%;
+        --studeo-derive-border-strong-mix: 58%;
+        --studeo-derive-text-muted-mix: 24%;
+        --studeo-derive-subtle-mix: 18%;
+        --studeo-derive-text-min: 0.82;
+        --studeo-derive-text-max: 1;
+    }
+
+    :root, [data-studeo-scope] {
+        --studeo-color-surface: color-mix(in oklab, var(--studeo-color-background), white var(--studeo-derive-surface-lift));
+        --studeo-color-border: color-mix(in oklab, var(--studeo-color-background), var(--studeo-color-text) var(--studeo-derive-border-mix));
+        --studeo-color-border-strong: color-mix(in oklab, var(--studeo-color-background), var(--studeo-color-text) var(--studeo-derive-border-strong-mix));
+        --studeo-color-field: color-mix(in oklab, var(--studeo-color-surface), var(--studeo-color-text) 4%);
+        --studeo-color-text-muted: color-mix(in oklab, var(--studeo-color-text), var(--studeo-color-background) var(--studeo-derive-text-muted-mix));
+        --studeo-color-accent-foreground: contrast-color(var(--studeo-color-accent));
+        --studeo-color-accent-subtle: color-mix(in oklab, var(--studeo-color-background), var(--studeo-color-accent) var(--studeo-derive-subtle-mix));
+        --studeo-color-accent-text: oklch(from var(--studeo-color-accent) clamp(var(--studeo-derive-text-min), l, var(--studeo-derive-text-max)) c h);
+        --studeo-color-danger-foreground: contrast-color(var(--studeo-color-danger));
+        --studeo-color-danger-subtle: color-mix(in oklab, var(--studeo-color-background), var(--studeo-color-danger) var(--studeo-derive-subtle-mix));
+        --studeo-color-danger-text: oklch(from var(--studeo-color-danger) clamp(var(--studeo-derive-text-min), l, var(--studeo-derive-text-max)) c h);
+        --studeo-color-success-foreground: contrast-color(var(--studeo-color-success));
+        --studeo-color-success-subtle: color-mix(in oklab, var(--studeo-color-background), var(--studeo-color-success) var(--studeo-derive-subtle-mix));
+        --studeo-color-success-text: oklch(from var(--studeo-color-success) clamp(var(--studeo-derive-text-min), l, var(--studeo-derive-text-max)) c h);
+        --studeo-color-warning-foreground: contrast-color(var(--studeo-color-warning));
+        --studeo-color-warning-subtle: color-mix(in oklab, var(--studeo-color-background), var(--studeo-color-warning) var(--studeo-derive-subtle-mix));
+        --studeo-color-warning-text: oklch(from var(--studeo-color-warning) clamp(var(--studeo-derive-text-min), l, var(--studeo-derive-text-max)) c h);
+        --studeo-color-info-foreground: contrast-color(var(--studeo-color-info));
+        --studeo-color-info-subtle: color-mix(in oklab, var(--studeo-color-background), var(--studeo-color-info) var(--studeo-derive-subtle-mix));
+        --studeo-color-info-text: oklch(from var(--studeo-color-info) clamp(var(--studeo-derive-text-min), l, var(--studeo-derive-text-max)) c h);
+        --studeo-color-focus-ring: var(--studeo-color-accent-text);
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "name": "studeo/vue-ui",
+    "description": "Vue components that implement the Studeo user interface specification.",
+    "type": "library",
+    "license": "MIT",
+    "require-dev": {
+        "studeo/ui-spec": "^0.1"
+    },
+    "config": {
+        "process-timeout": 900,
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "npm test",
+        "browser": [
+            "npx playwright install chromium firefox webkit",
+            "npm run test:browser"
+        ],
+        "check": "npm run check",
+        "lint": "npm run lint",
+        "analyse": "npm run typecheck",
+        "build": "npm run build",
+        "css": "npm run css",
+        "icons": "npm run icons",
+        "messages": "npm run messages"
+    }
+}

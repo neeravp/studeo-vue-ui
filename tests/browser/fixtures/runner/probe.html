@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Runner probe</title>
+</head>
+<body>
+    <button type="button">Save</button>
+    <button type="button">Save draft</button>
+
+    <label>Email <input type="text" id="email"></label>
+
+    <div data-studeo-checkbox>
+        <label><input type="checkbox" id="remember"> Remember me</label>
+    </div>
+
+    <button type="button" id="reveal" aria-pressed="false">Show password</button>
+
+    <p data-studeo-text>Choose   how you
+        sign in.</p>
+
+    <ul data-studeo-list><li>Ada Lovelace</li><li>Grace Hopper</li></ul>
+
+    <div data-studeo-note hidden>A hidden note</div>
+    <span data-studeo-twin>one</span>
+    <span data-studeo-twin>two</span>
+    <input type="text" aria-label="Off" data-studeo-off disabled>
+    <span data-studeo-flag></span>
+
+    <script>
+        document.getElementById('remember').addEventListener('change', (event) => {
+            event.target.closest('[data-studeo-checkbox]').toggleAttribute('data-studeo-checked', event.target.checked);
+        });
+        document.getElementById('reveal').addEventListener('click', (event) => {
+            event.target.setAttribute('aria-pressed', event.target.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+        });
+    </script>
+</body>
+</html>

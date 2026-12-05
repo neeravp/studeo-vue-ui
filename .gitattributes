@@ -1,0 +1,17 @@
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/bin export-ignore
+/build export-ignore
+/components export-ignore
+/gallery export-ignore
+/tests export-ignore
+/index.ts export-ignore
+/package.json export-ignore
+/package-lock.json export-ignore
+/tsconfig*.json export-ignore
+/vite*.config.ts export-ignore
+/vitest.config.ts export-ignore
+/playwright.config.mjs export-ignore
+/eslint*.config.js export-ignore
+/eslint-rules export-ignore

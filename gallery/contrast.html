@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contrast</title>
+    <link rel="stylesheet" href="/studeo.css">
+    <style>
+        body { background: var(--studeo-color-background); color: var(--studeo-color-text); }
+        table { border-collapse: collapse; }
+        th, td { border: 1px solid currentColor; padding: 0.25rem 0.75rem; text-align: left; }
+        [data-gallery-outcome="fail"] [data-gallery-result] { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Contrast of the colours in force</h1>
+    <p><a data-gallery-index href="/index.html">Back to the gallery</a></p>
+    <p>The ratio is what this browser computes from the variables that are set on this page, so a host sees its own colours here.</p>
+    <p data-gallery-summary>Computing the ratios needs script.</p>
+    <table>
+        <thead>
+            <tr><th>Text</th><th>On</th><th>Minimum</th><th>Sample</th><th>Ratio</th><th>Result</th></tr>
+        </thead>
+        <tbody data-gallery-pairs></tbody>
+    </table>
+    <script type="module" src="./contrast.ts"></script>
+</body>
+</html>
